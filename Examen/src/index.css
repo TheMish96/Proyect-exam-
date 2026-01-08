@@ -1,0 +1,38 @@
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  /* Esquema de color de fondo general */
+  background-color: #f0f2f5; 
+  color: #213547;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center; /* Centra el contenido si es poco, o deja scroll si es mucho */
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Reset básico para inputs y botones */
+button {
+  font-family: inherit;
+}
+
+/* Scrollbar personalizada (opcional, da puntos por estética) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+  background: #888; 
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
